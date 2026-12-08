@@ -1,2 +1,0 @@
-# receipt-reader-scanner-agent-
-.
