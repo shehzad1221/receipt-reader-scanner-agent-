@@ -1,0 +1,8 @@
+Model: PP-OCRv5_server_rec
+Stage: Before Fine-Tuning
+Accuracy: 75.7463%
+Normalized Edit Similarity: 93.1593%
+FPS: 0.5952
+Training Crops: 898
+Validation Crops: 271
+Device: CPU
