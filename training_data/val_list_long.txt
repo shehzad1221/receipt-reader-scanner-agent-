@@ -1,0 +1,35 @@
+val/val_0000_0005.jpg	haol enerprses. shao enterprises.N
+val/val_0000_0006.jpg	DHARWAD Karnataka India, 580031
+val/val_0000_0015.jpg	Merchant Provided Information
+val/val_0001_0005.jpg	3710748c305008d64c1e3958218568649051
+val/val_0001_0008.jpg	Bisleri International Private Limited
+val/val_0001_0009.jpg	Invoice No:KARCIN270110756
+val/val_0001_0012.jpg	Plol.No 190.KIAD8 Industnial Area Beur
+val/val_0001_0014.jpg	Dhanwad.Hubli-Dharwad58o011
+val/val_0001_0015.jpg	Eway-Bill No.:152590309839
+val/val_0001_0021.jpg	CIN NO.:U15540MH1984PTC127572
+val/val_0001_0033.jpg	Details of Buyer-(Billed To)
+val/val_0001_0041.jpg	Plot. No 190,KIADB Industrial Area Belur
+val/val_0001_0044.jpg	Dharwad,Hubli-Dharwad-580011
+val/val_0001_0045.jpg	NEKAR BHAVAN,VIDYANAGAR. Hubballi.
+val/val_0001_0046.jpg	NEKAR BHAVAN. VIDYANAGAR,Hubballi,
+val/val_0001_0065.jpg	Email ld:kswastikagency@gmail.com
+val/val_0001_0066.jpg	Email ld:kswastikagency@gmail.com
+val/val_0001_0085.jpg	Bisleri Water 250ML 24 (MRP 144)
+val/val_0001_0096.jpg	Bisleri Water 300ML 24 (MRP 168)
+val/val_0001_0107.jpg	Bisleri Water 1LTR 12 (MRP 240)
+val/val_0001_0118.jpg	Bisleri Water 1LTR 12 (MRP 240)
+val/val_0001_0127.jpg	Bisleri Water 2LTR 09 (MRP 270)
+val/val_0001_0137.jpg	Bisleri Water 5LTR 01 (MRP 80)
+val/val_0001_0147.jpg	Bisleri Water 10LTR 01 (MRP 130)
+val/val_0001_0172.jpg	Total Invoice Value in words : One Lakh Two Thousand One Hundred Forty Rupees Only
+val/val_0001_0208.jpg	Bisleri International Private Limited
+val/val_0001_0210.jpg	Bank Acc.No.:094010200006897
+val/val_0001_0215.jpg	"l/we are certifed that Food/Foods mentioned in this invoice is/are warranted to be one the nature and quality whichivthese purpors/ purported to be"
+val/val_0001_0216.jpg	Certifed that the particulars given above are true and corect and the amount indicated represents the price actually charged & that there is no additional consideration lowing directly
+val/val_0002_0044.jpg	Lunch Time: 2 p.m to 3 p.m
+val/val_0002_0045.jpg	Delivery Time:4 p.m'to 8 p.m
+val/val_0002_0047.jpg	#9, 4th Cross Street, Subbarayalu Nagar,
+val/val_0002_0049.jpg	Thirupapuliyur, Cuddalore.
+val/val_0002_0050.jpg	Ph:04142-223115,96559 93355
+val/val_0002_0051.jpg	varnammthetrueyou@gmail.com

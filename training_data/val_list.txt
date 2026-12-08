@@ -1,0 +1,306 @@
+val/val_0000_0000.jpg	IIP
+val/val_0000_0001.jpg	paytm
+val/val_0000_0002.jpg	Success
+val/val_0000_0003.jpg	650
+val/val_0000_0004.jpg	SHANTI ENTERPRISES
+val/val_0000_0005.jpg	haol enerprses. shao enterprises.N
+val/val_0000_0006.jpg	DHARWAD Karnataka India, 580031
+val/val_0000_0007.jpg	19 Sep 202.06 00PM
+val/val_0000_0008.jpg	Payment Details
+val/val_0000_0009.jpg	19402
+val/val_0000_0010.jpg	Payin Txn iD
+val/val_0000_0011.jpg	Merchant Info
+val/val_0000_0012.jpg	609190592
+val/val_0000_0013.jpg	TID
+val/val_0000_0014.jpg	2727734
+val/val_0000_0015.jpg	Merchant Provided Information
+val/val_0000_0016.jpg	19402
+val/val_0000_0017.jpg	cpayld
+val/val_0000_0018.jpg	Bay Nunber
+val/val_0000_0019.jpg	Nozzle Number
+val/val_0000_0020.jpg	Diescl
+val/val_0000_0021.jpg	Product Name:
+val/val_0000_0022.jpg	98.57
+val/val_0000_0023.jpg	Rate Per Lilre
+val/val_0000_0024.jpg	651
+val/val_0000_0025.jpg	Sale Amount
+val/val_0000_0026.jpg	651
+val/val_0000_0027.jpg	Sale Quantity
+val/val_0000_0028.jpg	MOP
+val/val_0000_0029.jpg	CASII
+val/val_0000_0030.jpg	Merct intC.
+val/val_0001_0000.jpg	2311012026
+val/val_0001_0001.jpg	Tax Invoice
+val/val_0001_0002.jpg	IRNN
+val/val_0001_0003.jpg	3007
+val/val_0001_0004.jpg	S405
+val/val_0001_0005.jpg	3710748c305008d64c1e3958218568649051
+val/val_0001_0006.jpg	Ack NO:112433071508542
+val/val_0001_0007.jpg	Date:18-10-2026
+val/val_0001_0008.jpg	Bisleri International Private Limited
+val/val_0001_0009.jpg	Invoice No:KARCIN270110756
+val/val_0001_0010.jpg	RPLogistics-Dharwad
+val/val_0001_0011.jpg	Invoice Date: 18-10-2026
+val/val_0001_0012.jpg	Plol.No 190.KIAD8 Industnial Area Beur
+val/val_0001_0013.jpg	Reference No.:
+val/val_0001_0014.jpg	Dhanwad.Hubli-Dharwad58o011
+val/val_0001_0015.jpg	Eway-Bill No.:152590309839
+val/val_0001_0016.jpg	KA
+val/val_0001_0017.jpg	Transporter Name:
+val/val_0001_0018.jpg	Bisleri
+val/val_0001_0019.jpg	IND
+val/val_0001_0020.jpg	Vehicle No.:KA43A2957
+val/val_0001_0021.jpg	CIN NO.:U15540MH1984PTC127572
+val/val_0001_0022.jpg	Driver Contact No:
+val/val_0001_0023.jpg	TAN NO.:BLRS01445D
+val/val_0001_0024.jpg	Place Or Supply:
+val/val_0001_0025.jpg	PANNO.:AACCA4355K
+val/val_0001_0026.jpg	Reverse Charges: No
+val/val_0001_0027.jpg	GSTIN N0.:29AACCA4355K1ZH
+val/val_0001_0028.jpg	External Ref No:
+val/val_0001_0029.jpg	FSSAIN0.:11226314000011
+val/val_0001_0030.jpg	GST Invoice Type:B2B
+val/val_0001_0031.jpg	Customer Reference:
+val/val_0001_0032.jpg	Consignment No./LR:
+val/val_0001_0033.jpg	Details of Buyer-(Billed To)
+val/val_0001_0034.jpg	Shipped To:
+val/val_0001_0035.jpg	Shipped From:
+val/val_0001_0036.jpg	Customer Code:KARC003993
+val/val_0001_0037.jpg	Customer Code:KARC003993
+val/val_0001_0038.jpg	RP Logistics-Dharwad
+val/val_0001_0039.jpg	Swastik Agnecy Hubballi
+val/val_0001_0040.jpg	Swastik Agnecy Hubballi
+val/val_0001_0041.jpg	Plot. No 190,KIADB Industrial Area Belur
+val/val_0001_0042.jpg	SNO.52712A,1
+val/val_0001_0043.jpg	SNO.52712A,1.
+val/val_0001_0044.jpg	Dharwad,Hubli-Dharwad-580011
+val/val_0001_0045.jpg	NEKAR BHAVAN,VIDYANAGAR. Hubballi.
+val/val_0001_0046.jpg	NEKAR BHAVAN. VIDYANAGAR,Hubballi,
+val/val_0001_0047.jpg	KA
+val/val_0001_0048.jpg	Dhanwad.Kamataka.580031
+val/val_0001_0049.jpg	Dharwad.Karnataka.580031
+val/val_0001_0050.jpg	IND
+val/val_0001_0051.jpg	DHARWAD.HUBLI-580031
+val/val_0001_0052.jpg	DHARWAD.HUBLI-580031
+val/val_0001_0053.jpg	GSTINNo.:29AACCA4355K1ZH
+val/val_0001_0054.jpg	KA
+val/val_0001_0055.jpg	KA
+val/val_0001_0056.jpg	IND
+val/val_0001_0057.jpg	IND
+val/val_0001_0058.jpg	StateCode:29
+val/val_0001_0059.jpg	StateCode/ State:29
+val/val_0001_0060.jpg	PAN:FGIPB4814C
+val/val_0001_0061.jpg	GSTIN:29FGIPB4814C1ZN
+val/val_0001_0062.jpg	GSTIN:29FGIPB4814C1ZN
+val/val_0001_0063.jpg	Ph No.:8147787781
+val/val_0001_0064.jpg	Ph No.:8147787781
+val/val_0001_0065.jpg	Email ld:kswastikagency@gmail.com
+val/val_0001_0066.jpg	Email ld:kswastikagency@gmail.com
+val/val_0001_0067.jpg	FSSAIn0.:21225077000665
+val/val_0001_0068.jpg	Payment Terms:ADV
+val/val_0001_0069.jpg	FSSAIn0.:21225077000665
+val/val_0001_0070.jpg	si.
+val/val_0001_0071.jpg	Item Code
+val/val_0001_0072.jpg	Product Description
+val/val_0001_0073.jpg	HSNISAC
+val/val_0001_0074.jpg	MRP
+val/val_0001_0075.jpg	UOM
+val/val_0001_0076.jpg	Free
+val/val_0001_0077.jpg	aty
+val/val_0001_0078.jpg	Rate (RS.)
+val/val_0001_0079.jpg	Total Taxable
+val/val_0001_0080.jpg	No.
+val/val_0001_0081.jpg	Code
+val/val_0001_0082.jpg	supply
+val/val_0001_0083.jpg	Amt (Rs.)
+val/val_0001_0084.jpg	BISW-250ML24-144
+val/val_0001_0085.jpg	Bisleri Water 250ML 24 (MRP 144)
+val/val_0001_0086.jpg	1
+val/val_0001_0087.jpg	22011010
+val/val_0001_0088.jpg	144
+val/val_0001_0089.jpg	Case
+val/val_0001_0090.jpg	No
+val/val_0001_0091.jpg	80.00
+val/val_0001_0092.jpg	117.14
+val/val_0001_0093.jpg	9.371.43
+val/val_0001_0094.jpg	RP26219/09/2026
+val/val_0001_0095.jpg	2BISW-300ML24-168
+val/val_0001_0096.jpg	Bisleri Water 300ML 24 (MRP 168)
+val/val_0001_0097.jpg	22011010
+val/val_0001_0098.jpg	168
+val/val_0001_0099.jpg	Case
+val/val_0001_0100.jpg	No
+val/val_0001_0101.jpg	30.00
+val/val_0001_0102.jpg	133.33
+val/val_0001_0103.jpg	4,000.00
+val/val_0001_0104.jpg	RP269 26/09/2026
+val/val_0001_0105.jpg	3
+val/val_0001_0106.jpg	BISW-1LTR12-240
+val/val_0001_0107.jpg	Bisleri Water 1LTR 12 (MRP 240)
+val/val_0001_0108.jpg	22011010
+val/val_0001_0109.jpg	240
+val/val_0001_0110.jpg	Case
+val/val_0001_0111.jpg	No
+val/val_0001_0112.jpg	620.00
+val/val_0001_0113.jpg	115.24
+val/val_0001_0114.jpg	71.447.62
+val/val_0001_0115.jpg	RP28714/10/2026
+val/val_0001_0116.jpg	4
+val/val_0001_0117.jpg	BISW-1LTR12-240
+val/val_0001_0118.jpg	Bisleri Water 1LTR 12 (MRP 240)
+val/val_0001_0119.jpg	22011010
+val/val_0001_0120.jpg	240
+val/val_0001_0121.jpg	Case
+val/val_0001_0122.jpg	Yes
+val/val_0001_0123.jpg	42.00
+val/val_0001_0124.jpg	RP287 14/10/2026
+val/val_0001_0125.jpg	5
+val/val_0001_0126.jpg	BISW-2LTR09-270
+val/val_0001_0127.jpg	Bisleri Water 2LTR 09 (MRP 270)
+val/val_0001_0128.jpg	22011010
+val/val_0001_0129.jpg	270
+val/val_0001_0130.jpg	Case
+val/val_0001_0131.jpg	No
+val/val_0001_0132.jpg	30.00
+val/val_0001_0133.jpg	169.52
+val/val_0001_0134.jpg	5,085.71
+val/val_0001_0135.jpg	RP275 02/10/2026
+val/val_0001_0136.jpg	6BIS-5LTR01-80
+val/val_0001_0137.jpg	Bisleri Water 5LTR 01 (MRP 80)
+val/val_0001_0138.jpg	22011010
+val/val_0001_0139.jpg	80
+val/val_0001_0140.jpg	Case
+val/val_0001_0141.jpg	No
+val/val_0001_0142.jpg	40.00
+val/val_0001_0143.jpg	58.10
+val/val_0001_0144.jpg	2,323.81
+val/val_0001_0145.jpg	RP265 22/09/2026
+val/val_0001_0146.jpg	7BIS-10LTR01-130
+val/val_0001_0147.jpg	Bisleri Water 10LTR 01 (MRP 130)
+val/val_0001_0148.jpg	22011010
+val/val_0001_0149.jpg	130
+val/val_0001_0150.jpg	Case
+val/val_0001_0151.jpg	No
+val/val_0001_0152.jpg	50.00
+val/val_0001_0153.jpg	100.95
+val/val_0001_0154.jpg	5.047.62
+val/val_0001_0155.jpg	RP278 05/10/2026
+val/val_0001_0156.jpg	TOTAL
+val/val_0001_0157.jpg	892.00
+val/val_0001_0158.jpg	97,276.19
+val/val_0001_0159.jpg	Taxable Value
+val/val_0001_0160.jpg	97,276.19
+val/val_0001_0161.jpg	For SWASTIK AGENCY
+val/val_0001_0162.jpg	Add: GST Value
+val/val_0001_0163.jpg	4,863.82
+val/val_0001_0164.jpg	Add: TCS Payable
+val/val_0001_0165.jpg	0.00
+val/val_0001_0166.jpg	2311012026
+val/val_0001_0167.jpg	Round Off
+val/val_0001_0168.jpg	-0.01
+val/val_0001_0169.jpg	Proprietov
+val/val_0001_0170.jpg	Invoice Value
+val/val_0001_0171.jpg	102,140.00
+val/val_0001_0172.jpg	Total Invoice Value in words : One Lakh Two Thousand One Hundred Forty Rupees Only
+val/val_0001_0173.jpg	CGST
+val/val_0001_0174.jpg	SGST
+val/val_0001_0175.jpg	IGST
+val/val_0001_0176.jpg	Comp Cess
+val/val_0001_0177.jpg	SI.
+val/val_0001_0178.jpg	HSNISAC
+val/val_0001_0179.jpg	Total Taxable
+val/val_0001_0180.jpg	%
+val/val_0001_0181.jpg	AMT
+val/val_0001_0182.jpg	%
+val/val_0001_0183.jpg	AMT
+val/val_0001_0184.jpg	%
+val/val_0001_0185.jpg	AMT
+val/val_0001_0186.jpg	%
+val/val_0001_0187.jpg	AMT
+val/val_0001_0188.jpg	Total Tax Amount (Rs)
+val/val_0001_0189.jpg	No.
+val/val_0001_0190.jpg	Code
+val/val_0001_0191.jpg	Amt (Rs.)
+val/val_0001_0192.jpg	1
+val/val_0001_0193.jpg	22011010
+val/val_0001_0194.jpg	97,276.19
+val/val_0001_0195.jpg	2.50
+val/val_0001_0196.jpg	2,431.91
+val/val_0001_0197.jpg	2.50
+val/val_0001_0198.jpg	2,431.91
+val/val_0001_0199.jpg	0.00
+val/val_0001_0200.jpg	0.00
+val/val_0001_0201.jpg	4,863.82
+val/val_0001_0202.jpg	Total
+val/val_0001_0203.jpg	97,276.19
+val/val_0001_0204.jpg	2,431.91
+val/val_0001_0205.jpg	2,431.91
+val/val_0001_0206.jpg	4.863.82
+val/val_0001_0207.jpg	Bank Details
+val/val_0001_0208.jpg	Bisleri International Private Limited
+val/val_0001_0209.jpg	Bank Name:AXIS BANK LTD
+val/val_0001_0210.jpg	Bank Acc.No.:094010200006897
+val/val_0001_0211.jpg	PVT
+val/val_0001_0212.jpg	IFSC/NEFTCode:UTIB0000094
+val/val_0001_0213.jpg	RWAD
+val/val_0001_0214.jpg	Authorized Signatory
+val/val_0001_0215.jpg	"l/we are certifed that Food/Foods mentioned in this invoice is/are warranted to be one the nature and quality whichivthese purpors/ purported to be"
+val/val_0001_0216.jpg	Certifed that the particulars given above are true and corect and the amount indicated represents the price actually charged & that there is no additional consideration lowing directly
+val/val_0001_0217.jpg	or indirectly from buyer.
+val/val_0002_0000.jpg	Varnamm
+val/val_0002_0001.jpg	th trit yo.
+val/val_0002_0002.jpg	20.471
+val/val_0002_0003.jpg	mobile : 9994508090
+val/val_0002_0004.jpg	19/03/22
+val/val_0002_0005.jpg	Date
+val/val_0002_0006.jpg	Customer No: IMB
+val/val_0002_0007.jpg	No.
+val/val_0002_0008.jpg	Description of Goods
+val/val_0002_0009.jpg	Qty
+val/val_0002_0010.jpg	Rate
+val/val_0002_0011.jpg	Amount
+val/val_0002_0012.jpg	silk cloth 1m 250 250
+val/val_0002_0013.jpg	1.
+val/val_0002_0014.jpg	2.
+val/val_0002_0015.jpg	lining Salwar Suits
+val/val_0002_0016.jpg	3.
+val/val_0002_0017.jpg	Blouse
+val/val_0002_0018.jpg	4.
+val/val_0002_0019.jpg	Lining Blouse
+val/val_0002_0020.jpg	150
+val/val_0002_0021.jpg	1800
+val/val_0002_0022.jpg	Picco & Fall
+val/val_0002_0023.jpg	7
+val/val_0002_0024.jpg	5.
+val/val_0002_0025.jpg	12
+val/val_0002_0026.jpg	Blue Saree Pico Only
+val/val_0002_0027.jpg	1
+val/val_0002_0028.jpg	20
+val/val_0002_0029.jpg	20
+val/val_0002_0030.jpg	6.
+val/val_0002_0031.jpg	Skirt & Blouse
+val/val_0002_0032.jpg	7.
+val/val_0002_0033.jpg	Pattern & aari,
+val/val_0002_0034.jpg	88201
+val/val_0002_0035.jpg	Details:
+val/val_0002_0036.jpg	Bloe 8S.1
+val/val_0002_0037.jpg	1400
+val/val_0002_0038.jpg	13- Saree
+val/val_0002_0039.jpg	Total 8,120
+val/val_0002_0040.jpg	14-Blouse
+val/val_0002_0041.jpg	Courier charge
+val/val_0002_0042.jpg	+400
+val/val_0002_0043.jpg	8520
+val/val_0002_0044.jpg	Lunch Time: 2 p.m to 3 p.m
+val/val_0002_0045.jpg	Delivery Time:4 p.m'to 8 p.m
+val/val_0002_0046.jpg	Sunday Holiday
+val/val_0002_0047.jpg	#9, 4th Cross Street, Subbarayalu Nagar,
+val/val_0002_0048.jpg	8,520
+val/val_0002_0049.jpg	Thirupapuliyur, Cuddalore.
+val/val_0002_0050.jpg	Ph:04142-223115,96559 93355
+val/val_0002_0051.jpg	varnammthetrueyou@gmail.com
+val/val_0002_0052.jpg	15
+val/val_0002_0053.jpg	450
+val/val_0002_0054.jpg	6750
+val/val_0002_0055.jpg	Due Date : 26/03/22
+val/val_0002_0056.jpg	Total 8820

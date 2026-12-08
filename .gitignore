@@ -1,0 +1,9 @@
+﻿.venv/
+.venv_paddle/
+__pycache__/
+*.pyc
+output/
+training/
+*.states
+*.pdparams
+*.pdopt

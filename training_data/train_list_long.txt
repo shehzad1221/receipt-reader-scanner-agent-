@@ -1,0 +1,124 @@
+train/train_0000_0002.jpg	Clickcrawl Media Private Limited
+train/train_0000_0006.jpg	13281/Q/AV1, THIRTHANAKABUILDING, 1STFLOOR, SUDARSHAN DESA COLONY,
+train/train_0000_0007.jpg	BHAVANI NAGAR, SARASWATAPUR_ DHARWAD, DharWad, Karnataka, 56O002
+train/train_0000_0018.jpg	A Division of VRL LQGISTI.
+train/train_0000_0092.jpg	Two Hundred Ninety Fve Rupees
+train/train_0000_0095.jpg	Clickcrawl Media Private Limite d
+train/train_0000_0099.jpg	State Bank of india Vidyanagar
+train/train_0000_0105.jpg	Clickcrawl Media Private Limlted
+train/train_0001_0004.jpg	Agricultural Research Station
+train/train_0001_0008.jpg	To M/s Shree Agritech Private Ltd.,
+train/train_0001_0042.jpg	Total in words: Five thousaund ninety
+train/train_0001_0053.jpg	SIRIGANGOTRI SEEDS PVT.LTD.
+train/train_0001_0054.jpg	J.tA.Puram, Gurazala (ind.), Painadu (Dt)
+train/train_0001_0055.jpg	Sangamaheswarapuram,Gurazaia
+train/train_0002_0006.jpg	Main Bazar Chandimarh Mughal Road Block Buffaiz Sarankote Poonch (J & K
+train/train_0002_0007.jpg	ALL KINDS-OF GROCERIES, DRY FRUITS, SPICES. KAHWA, TEA, SUGAR, RICE,ATTA, OILS, SOAP ETC
+train/train_0002_0059.jpg	Ine Handred Twenty Six Only Rupees
+train/train_0002_0061.jpg	NOTE: GOODS ONCE SOLD WILL NOT BE TAKEN BACK
+train/train_0003_0000.jpg	BANGALORE WATER SUPPLY AND SEWERAGE BOARD
+train/train_0003_0027.jpg	264, 6TH BLOCK, VIDYARANYAPURA.
+train/train_0003_0037.jpg	aed adosws sas / Water Charges
+train/train_0003_0043.jpg	weestoa sus / Sanitary Charges
+train/train_0003_0045.jpg	&es sa weao sesI S C for borewell
+train/train_0003_0051.jpg	sioss ssee wa I Interest on Arrears
+train/train_0003_0063.jpg	This Bill Payable through Ecs
+train/train_0003_0064.jpg	Note : If payment is not made before the due date steps for disconnection of supply will be initiated
+train/train_0004_0004.jpg	Invoice No: KARCIN270110756
+train/train_0004_0005.jpg	Bisleri International Private Limited
+train/train_0004_0009.jpg	Plot. No 190.KIADB Industrial Area Belut
+train/train_0004_0010.jpg	Eway-Bill No.:152590309839
+train/train_0004_0011.jpg	Dharwad. Hubl-Dhanwad -580011
+train/train_0004_0018.jpg	CIN NO.:U15540MH1984PTC127572
+train/train_0004_0031.jpg	Details of Buyer -(Billed To)
+train/train_0004_0035.jpg	Plot. No 190,KIADB Industrial Area Belur
+train/train_0004_0038.jpg	Dharwad, Hubli-Dharwad -580011
+train/train_0004_0041.jpg	NEKAR BHAVAN. VIDYANAGAR, Hubbali.
+train/train_0004_0043.jpg	NEKAR BHAVAN,VIDYANAGAR, HubbaIi.
+train/train_0004_0060.jpg	Email ld:kswastikagency@gmail.com
+train/train_0004_0061.jpg	Emai Id:kswastikagency@gmail.com
+train/train_0004_0085.jpg	Bisleri Water 250ML 24 (MRP 144)
+train/train_0004_0095.jpg	Bisleri Water 300ML 24 (MRP 168)
+train/train_0004_0106.jpg	Bisleri Water 1LTR 12 (MRP 240)
+train/train_0004_0110.jpg	Bisleri Water 1LTR 12 (MRP 240)
+train/train_0004_0118.jpg	Bisleri Water 2LTR 09 (MRP 270)
+train/train_0004_0128.jpg	Bisleri Water 5LTR 01 (MRP 80)
+train/train_0004_0140.jpg	Bisleri Water 10LTR 01 (MRP 130)
+train/train_0004_0166.jpg	Total Invoice Value in words : One Lakh Two Thousand One Hundred Forty Rupees Only
+train/train_0004_0203.jpg	BankAcc.No.:094010200006897
+train/train_0004_0211.jpg	"/we are certified that Food/Foods mentioned in this invoice is/are warranted to be one the nature and quality which ivthese purpors/ purported to be"
+train/train_0004_0212.jpg	Certifed that the particulars given above are true and correct and the amount indicated represents the price actuallycharged & that there is no additonal consideration flowing directy
+train/train_0005_0003.jpg	NATARAJ BOOK MFGS(26-27)FROM 01.04.26
+train/train_0005_0006.jpg	NEAR AKKIHONDA GANAPATI TEMPLE,
+train/train_0005_0010.jpg	MOBNO.:9448541253.8710099999
+train/train_0005_0013.jpg	UDYAM:UDYAM-KR-13-0011096(Micro/Services)
+train/train_0005_0017.jpg	State Name: Karnataka, Code : 29
+train/train_0005_0022.jpg	State Name: Karnataka, Code:29
+train/train_0005_0023.jpg	Dispatched through Destination
+train/train_0005_0026.jpg	Place of receipt by shipper:
+train/train_0005_0029.jpg	City/Port of Loading City/Portof Discharge
+train/train_0005_0030.jpg	State Name:Karnataka, Code:29
+train/train_0005_0063.jpg	CHOTA BHEEM BUTTON BAG39232100
+train/train_0005_0129.jpg	Amount Chargeable (in words)
+train/train_0005_0131.jpg	INR Two Thousand Two Hundred Twenty Five Only
+train/train_0005_0159.jpg	Tax Amount (in words) : INR Three Hundred Twenty Sixand Twenty Eight paise Only
+train/train_0005_0161.jpg	AcHolder'sName:NATARAJ BOOK MFGS
+train/train_0005_0162.jpg	Bank Name :CANARA BANK OD ACCOUNT
+train/train_0005_0165.jpg	Branch&IFS Code: KOPPIKARROAD,HUBLI & CNRB0002538
+train/train_0005_0168.jpg	forNATARAJ BOOKMFGS(26-27)FROM01.04.26
+train/train_0005_0170.jpg	We declare that this invoice shows the actual price
+train/train_0005_0171.jpg	of the goods described and that all particulars are true and correct.
+train/train_0005_0173.jpg	SUBJECT TO HUBLI JURISDICTION
+train/train_0005_0174.jpg	This is a Computer Generated Invoice
+train/train_0006_0002.jpg	G-2, Shanti Bhawan, S.P. Verma Road, Patna-1 | Mob: 9334849593
+train/train_0006_0003.jpg	GSTIN:10AGBPJ5500B1ZJ I State: Bihar | Code: 10
+train/train_0006_0032.jpg	G-2 Shanti Bhawan S.P.Verma Road,Patna-1
+train/train_0006_0035.jpg	1. Goods once sold cannot be taken back.
+train/train_0006_0036.jpg	2. Warranty wil be given through Principal companies only Not by Store.
+train/train_0006_0038.jpg	No Warranty on physical damaged & burn part.
+train/train_0006_0039.jpg	4. All dispute are subject to Patna Jurisdiction.
+train/train_0007_0003.jpg	SNO 5271 2A 1 The Karnataka Handloom
+train/train_0007_0004.jpg	Development Corporation Ltd Nekar Bhavan
+train/train_0007_0007.jpg	Vidya Nagar Hubbali, Dharwad, Karnataka,
+train/train_0007_0021.jpg	Email:kswastikagency@gmail.com
+train/train_0007_0026.jpg	Address: Near KMC, Hubll, Kamataka, 580028
+train/train_0007_0027.jpg	Address: Gokul Road Hubll,
+train/train_0007_0028.jpg	Place of Supply: Karnataka
+train/train_0007_0038.jpg	Bisler Water 1LTR 12 (MRP 240)
+train/train_0007_0046.jpg	For ClickCrawl Media Pvt I.td.
+train/train_0007_0071.jpg	Ten Thousand Three Hundred Fifty Rupees
+train/train_0008_0003.jpg	Main Road, Kukatpally, Hyderabad-500 072.
+train/train_0008_0004.jpg	DISTRIBUTORS: ALL TYPES OF BOOK & STATIONERY
+train/train_0008_0005.jpg	ALL RECHARGE CARDS AVAILABLE
+train/train_0008_0031.jpg	goods once sold will not taken back.
+train/train_0008_0034.jpg	complete guide to reacts and friends
+train/train_0008_0035.jpg	Building Webapps With React
+train/train_0009_0002.jpg	#19,Karania Chambers, 3RD Block
+train/train_0009_0003.jpg	Basaveshwaranagar.Bengaluru-79
+train/train_0009_0028.jpg	FSSAI Lic No. 11219332000580
+train/train_0010_0001.jpg	(A Division of VRL LOGISTICS LIMITED)
+train/train_0010_0002.jpg	Regd.and Admin.office: Bengaluru Road, Varur HUBBALLl-581207
+train/train_0010_0003.jpg	GOODS AND SERVICE TAX(GST) NO.:29AABCV3609C1ZJ
+train/train_0010_0004.jpg	Scan for Terms and Condition
+train/train_0010_0006.jpg	Master Way Bill No.:74264805
+train/train_0010_0007.jpg	Booking From: HUBBALLI COURIER HUB
+train/train_0010_0033.jpg	NON NEGOTIABLE: I/We certify that this consignment does not contain personal mail, which infringes India Postal Act nor
+train/train_0010_0034.jpg	any Cash/Jewellery/Contrabound Drougs. Negotiable instruments or any prohibited items as per CentralState Authorities.
+train/train_0010_0036.jpg	IWe agree to pay the freight and all Central/State/Local levies,related GsT and other surcharges payable on this consignment.
+train/train_0010_0037.jpg	IWe agree and accept to the terms and conditions printed below & also standard trading conditions of VRL LOGiSTiCS LTD.
+train/train_0010_0039.jpg	Subjecf to Hubballi Jurisdiction only.
+train/train_0011_0025.jpg	Date :18/07/26 time: 14:52
+train/train_0011_0029.jpg	ATTENDANT ID:Not Available
+train/train_0011_0034.jpg	Thank You! Please Visit Again..
+train/train_0012_0003.jpg	Shop No. 30A, Ground Floor, Central Market Extn., Rampurl, Ghaziabad (UP)201011
+train/train_0012_0005.jpg	Name:Edrafter Legal Solutions pvt.ltd
+train/train_0012_0008.jpg	Address:6th floor.office No. 0603, corporate park,Tower A,sec-142,Noida,G.B.N(U.P)
+train/train_0012_0012.jpg	State:U.P GSTIN:0SAAFCE3342MIZF
+train/train_0012_0026.jpg	Rupees Thirty two thousand three hundred
+train/train_0012_0035.jpg	BANK DETAILS: BANK NAME: PUNJAB & SIND BANK
+train/train_0012_0042.jpg	Total Amount After Tax32345
+train/train_0012_0046.jpg	1. Interesl @24% wil be charged on invoice not paid on presentation.
+train/train_0012_0047.jpg	3. Our risk & responsility ceases as soon as the goods leave our premises.
+train/train_0012_0048.jpg	4. All dispules are Subject to Ghaziabad Jurisdiction only.
+train/train_0012_0049.jpg	4. Goods once sold wil not be taken back.
+train/train_0013_0001.jpg	31, Rajendranagar, Near Oriental School, R.N.Shetty Road, Hubli.
